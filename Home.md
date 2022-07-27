@@ -1,6 +1,10 @@
 Welcome to the lobby-plugin wiki!
 
-Warning! Plugin only teleporting player to the server, which name is "lobby"
+Warning! 
+Plugin only teleporting player to the server, which name is "lobby"
+Only Russian is supported. The config is missing at the moment.
+
+
 
 
 How to install the plugin:
